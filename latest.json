@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "notes": "إزالة النصوص التوضيحية من شاشات البرنامج.",
-  "pub_date": "2026-12-03T14:49:32.409Z",
+  "version": "1.1.2",
+  "notes": "دخول الموظف باسم المستخدم وكلمة المرور فقط.",
+  "pub_date": "2026-12-03T14:54:54.167Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWlyTys3ZDJSaitrcnhGM1lwZHFISnRDcVZMeStZUndXb21idnhGQWV2RlFQWjdmSkJ3UW8xVDlWMTJ1WEpoeDVrdGZuVUFkOFcvRE5oT1phQjhYK0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA5MzcxCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuMS4xX3g2NC1zZXR1cC5leGUKNzVHZ2JJdFh3S2wrZ2hiUUpoZTRUZk5McHlXSlFwVFZEVzd3eFpOOWYva2VNbURwekFsd1M1Nm5GUitRdUlmOFhxTHJNdkc5NHJORnZQZ3NDL2NlRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.1.1/alghaith-market_1.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVMTjNNRHZLRW90MnpxWUpSMHFxdS8rRTJhbStVZ3EvdGhXYWRlMTJNVFNtRU1xZFFPeTJ6dTZGNEkraDZidXh2VHRkVHpoR1hCSURmL1l1aHdVN2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA5NjkzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuMS4yX3g2NC1zZXR1cC5leGUKU2tEandOK1BJcTArVHlEQ3pzT2I0KzFtRURJRzFScWE0QkJhaUNzbkQ1Z2cyLzBHV0tCc1FuMVpOS3B5WlFxblQ2MXh4S0FsY2ZhOHhOMDk2bW9TQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.1.2/alghaith-market_1.1.2_x64-setup.exe"
     }
   }
 }
