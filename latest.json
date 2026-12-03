@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "notes": "تحديث تلقائي من داخل البرنامج، وواجهة مرتبة، ونوافذ تأكيد بشكل البرنامج.",
-  "pub_date": "2026-12-03T14:42:59.650Z",
+  "version": "1.1.1",
+  "notes": "إزالة النصوص التوضيحية من شاشات البرنامج.",
+  "pub_date": "2026-12-03T14:49:32.409Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXUyWDFURmJwNnNSQm04VEZmM2VzVWJxeDUwVVlXc09FNTFMUFhaVlhpSEtjbEdhM2FlSnF6aDBGcEprbWtIRjRzbTZYTzdTT1A1TVpnaDhSc1J5aVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4OTc5CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuMS4wX3g2NC1zZXR1cC5leGUKcGM5amQ4eTVrSjEwMDFJVE5FYk4yMXhWcHp6dytqb3ExSVppUDRxNnVXWG9CL2JwZ1N1c2c5OWUvV284QVZBckNFaWVKQkR2ajdDcXdsa2FBd29oQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.1.0/alghaith-market_1.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWlyTys3ZDJSaitrcnhGM1lwZHFISnRDcVZMeStZUndXb21idnhGQWV2RlFQWjdmSkJ3UW8xVDlWMTJ1WEpoeDVrdGZuVUFkOFcvRE5oT1phQjhYK0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA5MzcxCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuMS4xX3g2NC1zZXR1cC5leGUKNzVHZ2JJdFh3S2wrZ2hiUUpoZTRUZk5McHlXSlFwVFZEVzd3eFpOOWYva2VNbURwekFsd1M1Nm5GUitRdUlmOFhxTHJNdkc5NHJORnZQZ3NDL2NlRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.1.1/alghaith-market_1.1.1_x64-setup.exe"
     }
   }
 }
