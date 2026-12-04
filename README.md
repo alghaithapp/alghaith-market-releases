@@ -1,7 +1,7 @@
 # ماركت الغيث — ملفات التحديث
 
-آخر نسخة: **1.2.0**
+آخر نسخة: **1.3.0**
 
-للتثبيت لأول مرة نزّل: [alghaith-market_1.2.0_x64-setup.exe](1.2.0/alghaith-market_1.2.0_x64-setup.exe)
+للتثبيت لأول مرة نزّل: [alghaith-market_1.3.0_x64-setup.exe](1.3.0/alghaith-market_1.3.0_x64-setup.exe)
 
 بعدها يحدّث البرنامج نفسه تلقائياً.
