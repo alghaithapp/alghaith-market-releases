@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "فئات المنتجات لواجهة ماركت الغيث في التطبيق: يضيفها المدير وموظف الإدخال من الإعدادات أو من نموذج المنتج مباشرة، مع تصفية المنتجات حسب الفئة، ووقت التوصيل للمدير.",
-  "pub_date": "2026-12-04T17:39:15.479Z",
+  "version": "1.4.1",
+  "notes": "جلسة المدير تبقى محفوظة ولا تنتهي ما دام البرنامج يُفتح",
+  "pub_date": "2026-12-05T09:16:15.027Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXNPS3UxN1MrcXJJYS9sTSthYzlPSVRuTDVhR0dxam1DNkhObTJNaDk2TkVDOGQ2ak9ZUUUrdng5bU1zRy9PbzFqVmV1SFB5dGppQ1FSRlpyMEJTT1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA1OTU1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC4wX3g2NC1zZXR1cC5leGUKV25BRVlocDNRRjdUd3pLN3g3ZWEyQnJzUjhRN1R3eURhd29hbmIyOThlUTdEUzhGTWhVcEhTUUordjJjQ3Y4cklNQTl2ZDBkWkVBeWc1REJITUg3Q2c9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.0/alghaith-market_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVRc2xQejRsTU9rTGd1YkF0dGdtaGpWVHJPdExiaXhFSExFZWNHZXJWcGpMMnFaU25KTXJadkpiNzM3UDFwOGNnckYwVUlMRjlVWVk4NE5KR25YdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYyMTc0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC4xX3g2NC1zZXR1cC5leGUKRzN0VWxncGFWMHVXQVdNS3pJL2ZabkZ6c2lCS1B0ZFZXSUcxT1lXVTFHQUloUHVaT1lyRFEya25sTUdibnZYUE9BS1MwdEZXWDZlbDRPS3I2eGEvQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.1/alghaith-market_1.4.1_x64-setup.exe"
     }
   }
 }
