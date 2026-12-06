@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "الفاتورة في وسط الورقة بلا قصّ، وأرقام الباركود في الستيكر أوضح",
-  "pub_date": "2026-12-06T15:07:44.440Z",
+  "version": "1.5.1",
+  "notes": "اختيار التاريخ بقوائم يوم/شهر/سنة بدل التقويم، وزر «قراءة الكل» في الإشعارات",
+  "pub_date": "2026-12-06T16:23:33.638Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXNkMFpmbEJRdEVHNjNCTHJ3R3JDVWFQTS9JTDJyOS9PVStSMzZBQmhUaHV5eFlzb25FUEZSMEJpa1huSlNhandvNUw2a3hMWllSMHlvZWFYd1VHNXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5NjY0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNS4wX3g2NC1zZXR1cC5leGUKelJiTUFXeElKUXd3VmNZNFF4dTdNcVNuY3RZdzc3b0h6dzhVTUZUaVI5Y044WUxNRFBvT3R5NjJGNC81NE9jb3lMNmtqZFZVRHd5bk55T0N1TEU3REE9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.5.0/alghaith-market_1.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWpQaDhqYXhsYkVkNThybi9qMTc1Zm0xZGE1TTBJUHh5OWMzWEFQUjVaNFN3K3NXL1MyT3NrWlZ2eUV4NTcwdXVkU3VJeXI0dnRzR2ZVbkFnSmpkalEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc0MjEzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNS4xX3g2NC1zZXR1cC5leGUKajN5Y2UyMHhvSWlEOGVCdVVGemp0RzRCYkVvVkE2N0VNVFZjc2Z0TjdsbTdVU1VxWmcxaDJmZmc3VkJrY1FHeW15dEdSYmJGNHFWVEhIR0hJeVRwQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.5.1/alghaith-market_1.5.1_x64-setup.exe"
     }
   }
 }
