@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "notes": "جلسة المدير تبقى محفوظة ولا تنتهي ما دام البرنامج يُفتح",
-  "pub_date": "2026-12-05T09:16:15.027Z",
+  "version": "1.4.2",
+  "notes": "رقم المتجر الجديد 07872117733 واسمه هايبر ماركت الغيث. سجّل الدخول من جديد.",
+  "pub_date": "2026-12-06T12:51:16.615Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVRc2xQejRsTU9rTGd1YkF0dGdtaGpWVHJPdExiaXhFSExFZWNHZXJWcGpMMnFaU25KTXJadkpiNzM3UDFwOGNnckYwVUlMRjlVWVk4NE5KR25YdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYyMTc0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC4xX3g2NC1zZXR1cC5leGUKRzN0VWxncGFWMHVXQVdNS3pJL2ZabkZ6c2lCS1B0ZFZXSUcxT1lXVTFHQUloUHVaT1lyRFEya25sTUdibnZYUE9BS1MwdEZXWDZlbDRPS3I2eGEvQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.1/alghaith-market_1.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW5yVGJLWHdLZncrUG9zMHhJdnh0MzB1OTdveCtxL1V4ZWcyR2ZKRDNxZmlXZWd4MXdLN3B6RitSMGtTZTRmdWYvQytWL1k2d2lreGREeXh0ZzZtWndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNDc2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC4yX3g2NC1zZXR1cC5leGUKOS9paXdTYThnZDJ6RVFBK1VWT2VEOERyUjQxdG9wUXM1Zk5XVU5OaUdXRldNLzJPbjE1a1BqN1Z4anVVMkNFWEpUaUZEdVJNS05lS2pCcnJ6N2ZIQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.2/alghaith-market_1.4.2_x64-setup.exe"
     }
   }
 }
