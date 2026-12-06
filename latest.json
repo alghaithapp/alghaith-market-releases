@@ -1,11 +1,11 @@
 {
-  "version": "1.4.9",
-  "notes": "الفاتورة أضيق قليلاً حتى لا تُقصّ من اليمين، مع خانة لضبط عرض الطباعة في الإعدادات",
-  "pub_date": "2026-12-06T14:59:32.240Z",
+  "version": "1.5.0",
+  "notes": "الفاتورة في وسط الورقة بلا قصّ، وأرقام الباركود في الستيكر أوضح",
+  "pub_date": "2026-12-06T15:07:44.440Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXF4bzR2NnBKaFh5VU83bDlaZmRvVG5aN1E3bTJubWhpTG0wcjFDYlYvR29xaE9nNmVvb2Z4TVA0TDNGb244OEY2WlNTQmQwL0hJUWNNNFFIcXNZNlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5MTcxCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC45X3g2NC1zZXR1cC5leGUKbGI1ZFNadmxNTWtMUENQeHdKbmNvejlsaDJIYzBnUFJTSkpsMC9Eb0FZQXFVeXRlVk1jdmdvd1MrdnpscDFZMk44RGxHRDNSQXpCRklyTEEzdUVFQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.9/alghaith-market_1.4.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXNkMFpmbEJRdEVHNjNCTHJ3R3JDVWFQTS9JTDJyOS9PVStSMzZBQmhUaHV5eFlzb25FUEZSMEJpa1huSlNhandvNUw2a3hMWllSMHlvZWFYd1VHNXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5NjY0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNS4wX3g2NC1zZXR1cC5leGUKelJiTUFXeElKUXd3VmNZNFF4dTdNcVNuY3RZdzc3b0h6dzhVTUZUaVI5Y044WUxNRFBvT3R5NjJGNC81NE9jb3lMNmtqZFZVRHd5bk55T0N1TEU3REE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.5.0/alghaith-market_1.5.0_x64-setup.exe"
     }
   }
 }
