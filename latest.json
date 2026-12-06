@@ -1,11 +1,11 @@
 {
-  "version": "1.4.3",
-  "notes": "طباعة الفاتورة والملصقات مباشرة على الطابعة، اختيار طابعة الباركود، قائمة جانبية مطوية، إخفاء المنتجات في البيع حتى البحث، تاريخ الصلاحية إجباري",
-  "pub_date": "2026-12-06T13:45:16.503Z",
+  "version": "1.4.4",
+  "notes": "قائمة جانبية أوضح: أيقونات أكبر مع اسم مختصر تحت كل أيقونة",
+  "pub_date": "2026-12-06T13:54:25.258Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW10VXo0U2IrdTIwOVN2TTY5MlgyeWowTFdXYW1iSlVxWllYL05nSDNSNkdnRW1PaDVSRSs5alJOYy93NVI5a2J6VmEvMmVldllYNDBFYVNkZjY1OGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0NzE2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC4zX3g2NC1zZXR1cC5leGUKRzBNeGtmMitGQ2I1UzJsdFpkQWp0SUlXa0hmcHdmZVl4N05BU0xKU1lYWTNnUEtxUmJpUmZXWWpZVndRbmhTQnY1c3RsaU1IcFVuVncwQitkLy9aQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.3/alghaith-market_1.4.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXZFL3h4L0lCSjNxMmRCWnN2QkFlSy96YWl5b2NRbXlVd2ZtZndEZDJLS2NjaVR5ZGdpZGw0WHJyaCtqQitXdnk5Wjl5blJzVnViZ1pwYXdnaG1qckE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY1MjY0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC40X3g2NC1zZXR1cC5leGUKZ1N4OHdPNlU3OUdVWGdpZzFncTBlUWVsQTBIZWNLM1ZtY2NsRmp5Q0FpRExYa1hSaUpMbEF3YWIza2o4aHNESUgyc20zaWZvNmVHU2ZpS0xjcDEwREE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.4/alghaith-market_1.4.4_x64-setup.exe"
     }
   }
 }
