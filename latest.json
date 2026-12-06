@@ -1,11 +1,11 @@
 {
-  "version": "1.4.7",
-  "notes": "ستيكر الباركود يُطبع بمقاسه الصحيح وبالعرض، ستيكر واحد في كل مرة",
-  "pub_date": "2026-12-06T14:47:34.855Z",
+  "version": "1.4.8",
+  "notes": "رفع مكان الطباعة على ستيكر الباركود، مع خانة لضبط الرفع في الإعدادات",
+  "pub_date": "2026-12-06T14:55:39.564Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWowQitacEdUN2hJNTN5Z1JxTG9ScFpNVnlkMlB6M252MGRyVlB3alhmcWxROExmWU9UNm9TMmhQQ0tmVmo5eW5BTGd2UW9pOVl1MHBvTitlYmNBOGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY4NDU0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC43X3g2NC1zZXR1cC5leGUKQzEwSjMvSmhIajg3dExETDZsbWlQMDZVcHJpL25qN0xvNi8rSzIzWnVuUkFHVDNqdVkrZmtrK2pvdjZ4NnU2REU4SGtWOTF6YTNGNUtDbjlvdkh4Q0E9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.7/alghaith-market_1.4.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW9PMVZGQVN3M1hjc25WOGhQd0M2QmtWRVMydURYQ2g2Zmo3Tnc4a2dQQi82RzRnMG4zOUlKUVB5NlhPbElnbjRKblBRdE9lblowQSt2RUxqcXg5MFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY4OTM5CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNC44X3g2NC1zZXR1cC5leGUKc0NYa1hENjVjVXVwRHdRbHA5cmxXaXdna2hiQ0taL0Nlc2l4KzR0WXhTbWJCSmtFdnFvd3IxRGxyM3pLTk5pSUN6MmxkUkYxR2d5dXRmS3dhQytZRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.4.8/alghaith-market_1.4.8_x64-setup.exe"
     }
   }
 }
