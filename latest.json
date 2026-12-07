@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "notes": "قوائم شراء من التجار: نقداً أو آجل أو قسم وقسم مع موعد تسديد اختياري. تنبيه عند تغيّر سعر الشراء مع خيار القديم بسعره أو سعر موحّد. صفحة التجار. حد نفاد الكمية لكل منتج، وتاريخ الصلاحية إجباري. مزامنة أسرع للمنتجات.",
-  "pub_date": "2026-12-07T13:13:23.869Z",
+  "version": "1.7.0",
+  "notes": "المساهمون: منتجات بضاعة الأمانة تُباع من الكاشير فقط بحساب منفصل ونسبة متفق عليها، مع كشف وتسوية وسجل للتسويات. واسترجاع المنتجات: تعود الكمية للمخزون ويُعاد المبلغ للزبون.",
+  "pub_date": "2026-12-07T17:01:33.242Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW9ST0VabGxNWklkUmFFL1kybFVIWllRY2pJT2cvaXh1cEdaazhwQmh0MFVuL3RuZkdGVG9XZ25UdUNUTEkwUUp6bk9kYjNhUDZFY3J0UkR5TDB4Z3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5MjAzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNi4wX3g2NC1zZXR1cC5leGUKaVZLekl0UVJzNFM2VDBLWkQ3SXVCQ2pYUFBWZWU4czM3eW9EYkF0d25IUzJlczRzU1V4Y2diTjY3ZTZWL2JoMm9hRFdhTU8wR3hLUzd5OXpxbjVqQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.6.0/alghaith-market_1.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW1Dd2FYWHplaGdHQUcyV3BSRTczWFBiZEoxRkppeEhQUWFJQVg0M0tlVnM0ekpUNW1Vck1JcnlpTWFJUE81ZkxPQnNkNGl1VHNORVNKTERMSCtFREFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyODkyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy4wX3g2NC1zZXR1cC5leGUKVk5NQjlRRU45ejNNdU5kazVSN0RjdjNOUmVZSmhjaXI5MUF0TUVrOGFTZDIyTmdGR000eXlEd0M5OEsyVzdFeVByRlkwNFRjTkJ4ZXRzZm9kcFkvQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.0/alghaith-market_1.7.0_x64-setup.exe"
     }
   }
 }
