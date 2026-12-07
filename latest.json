@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "notes": "المساهمون: منتجات بضاعة الأمانة تُباع من الكاشير فقط بحساب منفصل ونسبة متفق عليها، مع كشف وتسوية وسجل للتسويات. واسترجاع المنتجات: تعود الكمية للمخزون ويُعاد المبلغ للزبون.",
-  "pub_date": "2026-12-07T17:01:33.242Z",
+  "version": "1.7.1",
+  "notes": "موظف إدخال البضاعة يستطيع إضافة مساهم جديد مع نسبته، ويصل للمدير إشعار بذلك.",
+  "pub_date": "2026-12-07T17:06:45.303Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW1Dd2FYWHplaGdHQUcyV3BSRTczWFBiZEoxRkppeEhQUWFJQVg0M0tlVnM0ekpUNW1Vck1JcnlpTWFJUE81ZkxPQnNkNGl1VHNORVNKTERMSCtFREFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyODkyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy4wX3g2NC1zZXR1cC5leGUKVk5NQjlRRU45ejNNdU5kazVSN0RjdjNOUmVZSmhjaXI5MUF0TUVrOGFTZDIyTmdGR000eXlEd0M5OEsyVzdFeVByRlkwNFRjTkJ4ZXRzZm9kcFkvQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.0/alghaith-market_1.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWczV3l1VWg4U1VocXN2bWxCa3BLUHlGS09ldWZIL2Q0MTdjeVdXT3NpY3A2VXhHaW0zSElQcXhTZzdTS1VEekZDS3BMbFdTVUFYYUdZb2VnZEQzUlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYzMjA0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy4xX3g2NC1zZXR1cC5leGUKaEtmUGNsTmhxc1Q1SHdJS1Iwdmw1RkI1bEhWZ2dlM1ZjaXFTbDhVVTVmOHFocUx2VXVRSjJZRE9WbnhoblV2RkV4aStrZ0ZqNndicGljenY0L1hQQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.1/alghaith-market_1.7.1_x64-setup.exe"
     }
   }
 }
