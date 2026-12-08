@@ -1,11 +1,11 @@
 {
-  "version": "1.7.2",
-  "notes": "شعار هايبر ماركت الغيث أيقونةً للبرنامج، وألوانه الجديدة (الأزرق والأحمر) في كل الشاشات.",
-  "pub_date": "2026-12-08T08:27:18.863Z",
+  "version": "1.7.3",
+  "notes": "تقليل التحديث الدوري: الطلبات تعتمد على الاتصال المباشر، وتخفيف تحديث الإشعارات والمنتجات والأسعار والتقارير.",
+  "pub_date": "2026-12-08T08:59:07.007Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW5jZHhOYjhyQTBhaEJlQ0NRK3UrdHdxWjR1UXB3OHhMOWtrZ1EzZ1VaYmxIWWpuV0M0dWk3Y2pIS3FrZGE1Q0ladE1WTWlMcUpxaVJPNXZjWTB4SWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE4NDM4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy4yX3g2NC1zZXR1cC5leGUKdFdZMTRHMHZmejB5a2I0SkkyWU1wZjFMWnY2SXcyYmYzcmc4MUR4K2pjcmVyZzNiOTdhL2R4dUpqMkMycFR3Q0VrU0loUnRwZjlzc2hCaXE2dkZ4Q0E9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.2/alghaith-market_1.7.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW83dC9Za0YxZFJjNVlZTW15UzV4Y2FxSWdDQkhRWVhKS3FHUThpWk9qMTNBY2hPcldzc2FEaWFtNXpvUHNNWk5zMDVGWjVZZittT2Z5ZW5wSk5wS1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIwMzQ2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy4zX3g2NC1zZXR1cC5leGUKYm04eVo3MURiQVRsMHlmTmZvUWgzZzdPWk9lYVh1aDlla09SZXhoZVlUOXZuRW4vQ0cySFNSMUZCYTNKWnhaUDBxc3QzOVZUTGdXT1Z6RWJvTkQxQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.3/alghaith-market_1.7.3_x64-setup.exe"
     }
   }
 }
