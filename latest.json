@@ -1,11 +1,11 @@
 {
-  "version": "1.7.7",
-  "notes": "البيع بالوزن مع ميزان الباركود",
-  "pub_date": "2026-12-08T15:40:24.526Z",
+  "version": "1.7.8",
+  "notes": "استلام الصناديق: فاتورة إغلاق النظام، واستلام المدير وتصفير الصندوق، وذمم الموظفين",
+  "pub_date": "2026-12-08T19:48:45.927Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXMzVE1kZStMSTF0RVlKN1ZkcVVzSlcxUktRSXQwNEJWK05tZ2VkVjlETFByY2t5NXU5VSt0d1JLeUZNNVNNOHRvTzRDRGJNODVoODdPVUp4YU9rUGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ0NDI0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy43X3g2NC1zZXR1cC5leGUKU2NHdTlDM2xLWmJpNmMxRjlERExzNWtSOXByckUremZ0dTk0YjBNdk1nNFp5eUZBZG9kalJ2S0VEZUZSOERXeW4xODJzUzVRcUZmQzhFQzNHRy9kQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.7/alghaith-market_1.7.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWlnS1lLYndFamdRZE0rNzZMM0N2QmNLOXFxNVlLMUlNRGJjbHBkWHRLajM2RVhuVHBTVXRCSGRsMTlZSUtxekNWRGVuTkhFdkhNdjJzUUxsSVB2QmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU5MzI1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy44X3g2NC1zZXR1cC5leGUKTEhzMVRrQWd3TzQ1NEV6TWZaZXIrL2xqeUJCTi9RaTYzRTNIaGVBV25VZHk3bTR4MTFSeGZpZkRzZTBvU3RuVlg5OGdPaVN6NVZMZklNRmdHWUpOQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.8/alghaith-market_1.7.8_x64-setup.exe"
     }
   }
 }
