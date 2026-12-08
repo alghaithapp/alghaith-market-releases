@@ -1,11 +1,11 @@
 {
-  "version": "1.7.6",
-  "notes": "سعر الجملة بلا تقريب، وكلمة مرور للإضافة لقائمة شراء سابقة",
-  "pub_date": "2026-12-08T14:53:03.517Z",
+  "version": "1.7.7",
+  "notes": "البيع بالوزن مع ميزان الباركود",
+  "pub_date": "2026-12-08T15:40:24.526Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVmY3MvZXEweGpsc2swYWY1Q3FNUEpBdTJSTkFDUFplbm9UcFFBQTNvNDNqYU9lYXhYSXF5Q0tKcEZJbFJEek9ubnR3bEFIcVpheDZSNVp0blJtdUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTgzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy42X3g2NC1zZXR1cC5leGUKL2NOOHFWWU1IQXE0YzV3bmFzMUN3cCt6NHpWRU1OSTJ0WWRLUTRIcGVmemVXTlFDT1hNbnhLTzAxamhVaGJxcTl3KzlwNDRHMGJEQWdxYnNieC9BQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.6/alghaith-market_1.7.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXMzVE1kZStMSTF0RVlKN1ZkcVVzSlcxUktRSXQwNEJWK05tZ2VkVjlETFByY2t5NXU5VSt0d1JLeUZNNVNNOHRvTzRDRGJNODVoODdPVUp4YU9rUGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ0NDI0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy43X3g2NC1zZXR1cC5leGUKU2NHdTlDM2xLWmJpNmMxRjlERExzNWtSOXByckUremZ0dTk0YjBNdk1nNFp5eUZBZG9kalJ2S0VEZUZSOERXeW4xODJzUzVRcUZmQzhFQzNHRy9kQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.7/alghaith-market_1.7.7_x64-setup.exe"
     }
   }
 }
