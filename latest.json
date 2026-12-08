@@ -1,11 +1,11 @@
 {
-  "version": "1.7.3",
-  "notes": "تقليل التحديث الدوري: الطلبات تعتمد على الاتصال المباشر، وتخفيف تحديث الإشعارات والمنتجات والأسعار والتقارير.",
-  "pub_date": "2026-12-08T08:59:07.007Z",
+  "version": "1.7.4",
+  "notes": "تغيير «فتح الدوام» إلى «فتح النظام» و«إغلاق الدوام» إلى «إغلاق النظام».",
+  "pub_date": "2026-12-08T09:38:18.766Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW83dC9Za0YxZFJjNVlZTW15UzV4Y2FxSWdDQkhRWVhKS3FHUThpWk9qMTNBY2hPcldzc2FEaWFtNXpvUHNNWk5zMDVGWjVZZittT2Z5ZW5wSk5wS1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIwMzQ2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy4zX3g2NC1zZXR1cC5leGUKYm04eVo3MURiQVRsMHlmTmZvUWgzZzdPWk9lYVh1aDlla09SZXhoZVlUOXZuRW4vQ0cySFNSMUZCYTNKWnhaUDBxc3QzOVZUTGdXT1Z6RWJvTkQxQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.3/alghaith-market_1.7.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXM0QlZkY1pCTDJId0N5d2s3M203VnVIK25qV1RnRHg2OVN1NnJrM3k1Qy9GNkVCVjd2OSsvcjAvQXp6Ujl0WXZyelAyTkRxY1F1ZjZ2RThjTkZPRXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIyNjk4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy40X3g2NC1zZXR1cC5leGUKQWJzd0wrZjFqV0RLQUdINFB1eU83WTVuNkFkZS94Z2lCYjh2Um1ka2JkajBNdlJ4UmRnQXF5MWhpQkp2cG56Z3NqY0dyYTVydksvazhhR25iVzlJQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.4/alghaith-market_1.7.4_x64-setup.exe"
     }
   }
 }
