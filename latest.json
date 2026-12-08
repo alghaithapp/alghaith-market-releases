@@ -1,11 +1,11 @@
 {
-  "version": "1.7.5",
-  "notes": "قسما الغذائية والمنزلية لهايبر ماركت الغيث: اختيار القسم عند إضافة المنتج، والصلاحية للغذائية فقط.",
-  "pub_date": "2026-12-08T14:41:05.166Z",
+  "version": "1.7.6",
+  "notes": "سعر الجملة بلا تقريب، وكلمة مرور للإضافة لقائمة شراء سابقة",
+  "pub_date": "2026-12-08T14:53:03.517Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWpQLzZlTWpsN3ZpTWtydGxBTG4vU1ZzUUNlaFVEbW9JUkRYMlczbE9VaTZaWkprUmNwVGpvQjQ5VjlINUY5dGJLOUN5V2IvYWxCVmRPVU9ZUHByaXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQwODY0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy41X3g2NC1zZXR1cC5leGUKYTh4dmhudk9mbW1XMlh3SWZYZXM1QTR4c3ErbnBjTS9WUVF4ZkVOdCtCN29VQTJWa3h3SjN6alg4Vjg1b2w1WFpQMGpBMC8waHVXWUhsUXY4SWpUQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.5/alghaith-market_1.7.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVmY3MvZXEweGpsc2swYWY1Q3FNUEpBdTJSTkFDUFplbm9UcFFBQTNvNDNqYU9lYXhYSXF5Q0tKcEZJbFJEek9ubnR3bEFIcVpheDZSNVp0blJtdUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTgzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy42X3g2NC1zZXR1cC5leGUKL2NOOHFWWU1IQXE0YzV3bmFzMUN3cCt6NHpWRU1OSTJ0WWRLUTRIcGVmemVXTlFDT1hNbnhLTzAxamhVaGJxcTl3KzlwNDRHMGJEQWdxYnNieC9BQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.6/alghaith-market_1.7.6_x64-setup.exe"
     }
   }
 }
