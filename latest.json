@@ -1,11 +1,11 @@
 {
-  "version": "1.7.8",
-  "notes": "استلام الصناديق: فاتورة إغلاق النظام، واستلام المدير وتصفير الصندوق، وذمم الموظفين",
-  "pub_date": "2026-12-08T19:48:45.927Z",
+  "version": "1.7.9",
+  "notes": "عملة قائمة الشراء: دينار أو دولار مع سعر الصرف، وتحويل سعر الشراء للدينار تلقائياً",
+  "pub_date": "2026-12-09T08:29:24.217Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWlnS1lLYndFamdRZE0rNzZMM0N2QmNLOXFxNVlLMUlNRGJjbHBkWHRLajM2RVhuVHBTVXRCSGRsMTlZSUtxekNWRGVuTkhFdkhNdjJzUUxsSVB2QmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU5MzI1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy44X3g2NC1zZXR1cC5leGUKTEhzMVRrQWd3TzQ1NEV6TWZaZXIrL2xqeUJCTi9RaTYzRTNIaGVBV25VZHk3bTR4MTFSeGZpZkRzZTBvU3RuVlg5OGdPaVN6NVZMZklNRmdHWUpOQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.8/alghaith-market_1.7.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXRSajZUcXAxWUdxK1lHY3YrV1BLM1BaR3VUNTZwelQ3R3VoNDNZNEcwSlpjbjFlTDc3TmtnOThrZW1MZnlUQTFUU3lRZDFrcHlPYVJLQWZESXVMaVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0OTYzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuNy45X3g2NC1zZXR1cC5leGUKNnBvVVMweXVMZG5ydk91Q0JqQ3IzSDZ4VTFwNi95VmJCRitjV2ZGL1FrRmNPblZRMXlRYkpJdktpekczcjM1OWZHQnN3K2RYK2dkZHNCdlgyc2VsQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.7.9/alghaith-market_1.7.9_x64-setup.exe"
     }
   }
 }
