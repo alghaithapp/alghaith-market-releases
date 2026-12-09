@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "notes": "أيقونة وشعار جديدان لهايبر ماركت الغيث",
-  "pub_date": "2026-12-09T09:17:03.119Z",
+  "version": "1.8.1",
+  "notes": "رفع صورة المنتج من الحاسوب",
+  "pub_date": "2026-12-09T11:28:41.309Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXR0emJwR0RydWpFSDhrSjBOc01qMVRLZ29VODVpRFV5cWF4ZU53eUErUkhWajA1L2l0U3hrcXRGMGhZY3E4QS9YQ1NRTVNLa29aVkgxKzFQdlpFSGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3ODIyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4wX3g2NC1zZXR1cC5leGUKWnVFdytwMmNDNXpWREt6TmtqYkVDdlBIQmdvN3FFdW9OZEhMZWRQczVVQ3ZKSUFYOXRBREcyeVl6bkYzdGJJak9FSSsxb1NWa0dCNEZyUTRQNlM2QXc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.0/alghaith-market_1.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWpLdEtxd2JPZFFqNmt2cm9TMS90L25SSWdXK3Z3dUxkL2pPWUZJeXJEcUUvUFhsRFUwbXN0eTZHY1RDbW5jaDd6NUg4b0dkQkRaRlczV0J3QzhXeFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE1NzIwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xX3g2NC1zZXR1cC5leGUKYjFVY2xJdW9iSlExcTV0WmJoQXZWS2JZbHoyT1Bsc3NOVmp6K0pqZFowcnFWOTQ0SGpQVCt2WVV1eXdIWkNWbzJ3L2hKbU51QW1HVGVPK1grUldGRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.1/alghaith-market_1.8.1_x64-setup.exe"
     }
   }
 }
