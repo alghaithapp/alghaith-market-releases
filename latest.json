@@ -1,11 +1,11 @@
 {
-  "version": "1.8.2",
-  "notes": "سعر الجملة والمفرد على ستيكر الباركود",
-  "pub_date": "2026-12-10T15:11:39.578Z",
+  "version": "1.8.3",
+  "notes": "إصلاح كتابة مقاس ستيكر الباركود",
+  "pub_date": "2026-12-10T18:16:55.809Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWdraFRoYkVNS1ZodkJqQTVTUVlyTmRYdlVsNzhwYUIya3RmMm55UjM3bGhMcS93dTF3TXNHaHR1V1F4S296RTkvQ2FVdUs3cTB3NFRZWTZySkF1c0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE1NDk5CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yX3g2NC1zZXR1cC5leGUKdGFOeFJMbk92Y2J5eE9udTRaaXFkNmQ2Ym5ZWmJJMnNmV3dsQXh3WDlqdUQxd3pXRmtzTFJRdnEvUm9sdnVIaGI0REFiNmp6eUg0RUFvdnNnVGV0QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.2/alghaith-market_1.8.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXJKeExCaXZkN2xmOFdETFF3di82aE5ETXdXcXJ0VUxLQnBHY1NBWkNUQnlseTRBL0ZUUjJFNmNFZjhCMXJ5NlBRaGl0dGEwWFBMWlhmclRGYUNZancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2NjE1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zX3g2NC1zZXR1cC5leGUKSTFPQ3pHSEFudXBhUThDZXBpWFUrSDFqNmhqemViVXJydlFHNmNIeWNoYUp4K1RWa2l6d3hlay9pbU8rRVJKeWExakxQOTllOHpsUWVoU3lBMFZMQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.3/alghaith-market_1.8.3_x64-setup.exe"
     }
   }
 }
