@@ -1,11 +1,11 @@
 {
-  "version": "1.8.3",
-  "notes": "إصلاح كتابة مقاس ستيكر الباركود",
-  "pub_date": "2026-12-10T18:16:55.809Z",
+  "version": "1.8.4",
+  "notes": "إعادة فتح قائمة الشراء والإضافة عليها، وإخفاء الميزان للمنزلية",
+  "pub_date": "2026-12-10T22:46:08.384Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXJKeExCaXZkN2xmOFdETFF3di82aE5ETXdXcXJ0VUxLQnBHY1NBWkNUQnlseTRBL0ZUUjJFNmNFZjhCMXJ5NlBRaGl0dGEwWFBMWlhmclRGYUNZancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2NjE1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zX3g2NC1zZXR1cC5leGUKSTFPQ3pHSEFudXBhUThDZXBpWFUrSDFqNmhqemViVXJydlFHNmNIeWNoYUp4K1RWa2l6d3hlay9pbU8rRVJKeWExakxQOTllOHpsUWVoU3lBMFZMQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.3/alghaith-market_1.8.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW9QTWNvK0tsZnJOdjlIcVMyeFVTZWtvd0hWSnRmWVBPMlFFMnU3RG1IMmJERjVxeXJybUhDTkNmczZQWXBRYllYSkUwcmNVZHBEbEo2eFBCUWk5TkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQyNzY3CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40X3g2NC1zZXR1cC5leGUKMmJoVXowbE1zSnZSNWRBNFdjdktWVkpDNVZPZFo5YUFWa2hEUnZEQ0dyTEhycW5aL1FPcXRwUlUwSlJPazRVSk9kN01FRHVnZEVHLy8ycHpTOGNkRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.4/alghaith-market_1.8.4_x64-setup.exe"
     }
   }
 }
