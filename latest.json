@@ -1,11 +1,11 @@
 {
-  "version": "1.8.7",
-  "notes": "زر إعادة طباعة الفاتورة، وزر بيع بالوزن عند إضافة منتج",
-  "pub_date": "2026-12-19T00:18:46.313Z",
+  "version": "1.8.8",
+  "notes": "البيع يستمر بدون إنترنت حتى بعد إعادة تشغيل البرنامج.",
+  "pub_date": "2026-12-19T16:09:07.862Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWt2UytWNmkxNGk1clN1VDhQMnZhTUtuaGdyYWlPWlZhVVp5TStlS004T0dMNXlZd2ZzVDMxYzhId21STWV0cE9GcW5RMGx6bVJHV3J4dmVnZnR0N2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM5NTI1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC43X3g2NC1zZXR1cC5leGUKYzU4WUhNSEY5Wmk4QXdDbDNONTlWVzJialdCRjNwMmUwblRFcE5sV0VGUkNMSmw4eVRObzRwZjNCNVFSazV6QmxERWM4Z0NZaEFlb1MweVdKeTE4REE9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.7/alghaith-market_1.8.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWhmMi9qV0F4L2EvRFZ4VmV4YWVYSGsyR0tnaWtTT0s3TTk1VVVnQ3lxc1phYnZxUlpTMkwyQUg3R0x5dWNUMHhHbWNmMzIyMnVVRlhqc0F0VVNzT1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk2NTQ3CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC44X3g2NC1zZXR1cC5leGUKdXMvd0huSStGRlp6cFVNNzc5Tnk5VzI2Q2FsMWRzMnNpZjRjS0h3aU95c29GdkxaMmtVekFrTmIrOUo1QzVCN1YvRVhkc1ZvMDlzbk1HQWRsMlNNRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.8/alghaith-market_1.8.8_x64-setup.exe"
     }
   }
 }
