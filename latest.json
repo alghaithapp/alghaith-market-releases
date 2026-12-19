@@ -1,11 +1,11 @@
 {
-  "version": "1.8.6",
-  "notes": "إصلاح ظهور سعر الجملة أعلى من سعر المفرد عند إضافة منتج",
-  "pub_date": "2026-12-17T13:50:25.498Z",
+  "version": "1.8.7",
+  "notes": "زر إعادة طباعة الفاتورة، وزر بيع بالوزن عند إضافة منتج",
+  "pub_date": "2026-12-19T00:18:46.313Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWp2aEFveGVURm5FV0JrdUVNQlRPTUgwMkNDSEpwcm43WVNLazU4cHd4aTllYW9uUWlNRFRzQWJRMFRpc1VYa3dsbm95TWNaemFFR3llTEQzWU84NlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE1NDI1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42X3g2NC1zZXR1cC5leGUKcHFEeWJWVGJzWk5lZkdRNVNWS1ExQkdXaDFTeEE1NlE3K3VMR0hiM0oxVlZKWE5CVlZtWEF2QnNTVnZqVUZnVjVxKzR1MktQOXh3MFN0aTZhNXVOQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.6/alghaith-market_1.8.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWt2UytWNmkxNGk1clN1VDhQMnZhTUtuaGdyYWlPWlZhVVp5TStlS004T0dMNXlZd2ZzVDMxYzhId21STWV0cE9GcW5RMGx6bVJHV3J4dmVnZnR0N2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM5NTI1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC43X3g2NC1zZXR1cC5leGUKYzU4WUhNSEY5Wmk4QXdDbDNONTlWVzJialdCRjNwMmUwblRFcE5sV0VGUkNMSmw4eVRObzRwZjNCNVFSazV6QmxERWM4Z0NZaEFlb1MweVdKeTE4REE9PQo=",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.7/alghaith-market_1.8.7_x64-setup.exe"
     }
   }
 }
