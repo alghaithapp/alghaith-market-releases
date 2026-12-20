@@ -1,11 +1,11 @@
 {
-  "version": "1.8.9",
-  "notes": "المدير يستطيع حذف منتج أُضيف بالخطأ من صفحة المنتجات أو من قائمة الشراء.",
-  "pub_date": "2026-12-19T17:25:22.320Z",
+  "version": "1.8.10",
+  "notes": "إتلاف المنتجات للمدير مع الكمية والسبب وخصم المخزون وسجل التكلفة في التقارير.",
+  "pub_date": "2026-12-20T09:54:16.886Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXYzRFVIL3hyaUxmLy9kMnNURm9BMkxWMnZqdzlBMnVmWERXU3ZrbGVSbGlTNmdjNzM4SkkyRm0xN21nb3pKSFE1YmdDK0JDVlpJVmVXY20ybmtXOWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAxMTIxCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC45X3g2NC1zZXR1cC5leGUKOU9NckJJYkNtWW9JZTdCVTd0U29oeUdJS1lvWjlZakdCWGR6ZEJKamxINkEveWVmemVqWnk2cHk3S0FxNGV4TkVEcnpvVE4wVEY0dmszalZWZStWQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.9/alghaith-market_1.8.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXV1aVpHZFh2ck1jaTVyaHlwdmJTT04wVkxYRzdTUTIrb3FSdytEN05hblJLVWw5TXUvTTBoaURuMVMwTmxwek9XdHU3aS9mWFl3NUEyNjE0dUxNYmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYwNDU2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xMF94NjQtc2V0dXAuZXhlCkRvU3czc0VkT1pQcHQ4UFg0Q3lMdS8yT1VGcjJqcDRMV1JERXpQSWJTYXJKSDRwY25JVGxIZStkOUFUdGMvZWQybUowdFJiQjFsd0k2N0QyT3BaT0RnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.10/alghaith-market_1.8.10_x64-setup.exe"
     }
   }
 }
