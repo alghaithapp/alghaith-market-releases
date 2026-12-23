@@ -1,11 +1,11 @@
 {
-  "version": "1.8.11",
-  "notes": "زر إظهار شريط المهام والتصغير في شاشة تسجيل الدخول، حفظ بيانات دخول الموظف بشكل آمن وإبقاء الجلسة عند انقطاع الإنترنت.",
-  "pub_date": "2026-12-20T16:33:25.450Z",
+  "version": "1.8.13",
+  "notes": "جعل طباعة باركود المنتجات اختيارية ومغلقة افتراضياً عند الإدخال والاستلام، وإضافة مزامنة منتجات الوزن والأسعار مع ميزان C-L1 عبر Ethernet.",
+  "pub_date": "2026-12-23T13:30:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXJocndLNlhqY1RkTEhCZzdLeDdyczNaVlBFVC96c1ZiUnA2Mk1LWmZCQ0NUR2VuQ1dCeHd3bUVOTGVxZVh0a2dEWVNaeUt6NVhNR0hzV3RhNzBLcEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg0Mzc1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xMV94NjQtc2V0dXAuZXhlCmFZZ3FVK1hCRng3MDFVZ0J5V2ViUE5oSUliWHJ0OFV2WXR6b29oTkRlYmxPT0U1NVdhYjgvWXRkZ09ncENheTg3blRieUtxeitTYUI3ZzNIQi9iaERnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.11/alghaith-market_1.8.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWl4bE1QTFZoclF3RVFoeHorWWdCbnJaL2w0ZEhTSzB5cGF1a0dacVRhSlQ0d21SMVRtOXRmUk1adHAvdWpucXU3T3hodk9xK3lQOEovbkVPM3YwM3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMxNTczCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xM194NjQtc2V0dXAuZXhlCmlYaTExeldrNXc5NEs2MDY1a2p5anluYkhIZjJFUDQybzkyNUR4QVp5MDFBVmVGWDEvaEUyVmZEVHFvOHc1NVdkZG10UzJNZmZNYmV2bWhKVm50M0F3PT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.13/alghaith-market_1.8.13_x64-setup.exe"
     }
   }
 }
