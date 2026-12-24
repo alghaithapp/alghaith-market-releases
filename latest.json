@@ -1,11 +1,11 @@
 {
-  "version": "1.8.15",
-  "notes": "حذف أصناف قوائم الشراء المفتوحة والمنتهية بكلمة المرور، مع تحديث المخزون ومجموع القائمة، وطباعة قوائم التجار بالدينار والدولار عبر طابعة الفواتير.",
-  "pub_date": "2026-12-23T16:12:39Z",
+  "version": "1.8.19",
+  "notes": "وكيل الكاشير الذكي وإرفاق الصور وتحليل قوائم المشتريات وإكمال الباركود والصلاحية، وحذف القوائم بكلمة المرور وإصلاح مزامنة حذف المنتجات.",
+  "pub_date": "2026-12-24T17:37:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXJuY0ZoTlR3TlpZKzM3Q0xST0poTVdjNk9mZ2c2M2hMSTRmQ010NGJKdWpnaFlDV1hwNmRFSXpoOVJyTkVxQVE5dlVyc3pEQmJSNEdyWHRaWm1KL0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQyMTc1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xNV94NjQtc2V0dXAuZXhlCm9zL3V6UEUyZkMzUDNkd25OTjRPeU9tbnIyV1ltYWZNT0NLdEgrYTEzR3dJNzBBekZhKzJSSjdSRHgzb2RqcUV2bkZ0R3ZVOWF5UWRndGNDZjZOSERRPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.15/alghaith-market_1.8.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWloSXlNZkJVL3hLdW0vdUE4TmpKdlZtc0M2UDd3WFF4WEw4eS9VczBwRjNQaktQb0xBb1YrNlVjbGFKbnI1eUJUYUdJSTBGdkg5cnZJM2tLWGdqdGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMzNTcyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xOV94NjQtc2V0dXAuZXhlCkFWY04xS3FZMGd6aVhEa0x6SkdhZklOWWRNREt1ZWpCRlRKMHd3U25MWGdSRCtmaWMrZHVNUjJFNnhqdFMvbTM5UzE4UGRMMzFnZFBUQkc2N3FTekJ3PT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.19/alghaith-market_1.8.19_x64-setup.exe"
     }
   }
 }
