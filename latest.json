@@ -1,11 +1,11 @@
 {
-  "version": "1.8.27",
-  "notes": "إدخال تاريخ صلاحية المنتج بالأرقام مباشرة من اليمين: اليوم ثم الشهر ثم السنة، مع الانتقال التلقائي والتحقق من صحة التاريخ ودعم الأرقام العربية والإنجليزية.",
-  "pub_date": "2026-12-25T13:05:30.660146Z",
+  "version": "1.8.31",
+  "notes": "النظام المحاسبي الجديد، نسب ربح المفرد والجملة داخل جداول المنتجات والمشتريات، إزالة الوكيل الداخلي، فتح القائمة الجانبية بالنقر فقط، وتصغير عمود التسلسل إلى ت.",
+  "pub_date": "2026-12-25T13:37:05.625855Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXFNSmRsM1A4S3VURHRUWmU5NVBSdCtINmlRVlFiQ2JZZnR5RGVDQzZmNUd3czFsRzFUZUxPSzB2MnowSW1mdnF5VFFqcUpKRXJpdEFKMWJtTUxwUlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAzODY1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yN194NjQtc2V0dXAuZXhlCjBZNHlLWEVvNFp6WFlwd3dCOGJVdEFnMG84cllkYUt0Q2FxWUs0RSt0czdNTWhhejcwcXhxVnUwWnNlVXVINis4b0hmWU45TGV4Z0JLanRpQlAwMkJ3PT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.27/alghaith-market_1.8.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWl6Tkw0b0hTd0pTc1hsMTBXY3FHam4yazBLcW5mRldIV2U5TTMzcUE5cDlTTGhDOTZNMkczSkpqa3BvY3ZwUFArQkVxY1NKSmhsVXB1Vmx5Tm00YUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA1NzMyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zMV94NjQtc2V0dXAuZXhlCmNPOHBwdEpiWFUxRlp4VjB0TFVZRC8zOVkyS0ZpV0tTSExGNTlBTTFpREJqSE43bEVBVDZkWFJWcmdvNjJPM1BVdzVsK1NMUTkvVXpPY2lET3VkSEN3PT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.31/alghaith-market_1.8.31_x64-setup.exe"
     }
   }
 }
