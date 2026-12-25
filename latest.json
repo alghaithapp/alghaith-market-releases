@@ -1,11 +1,11 @@
 {
-  "version": "1.8.32",
-  "notes": "إصلاح عرض الجداول وتثبيت عمود الإجراءات، بحيث تبقى أزرار التعديل والحذف والحفظ والإلغاء ظاهرة عند اتساع الجدول أو التمرير الأفقي.",
-  "pub_date": "2026-12-25T13:51:50.707545Z",
+  "version": "1.8.33",
+  "notes": "توليد الباركود وحفظ المنتج دون طباعة أو حفظه مع طباعة كامل الكمية المضافة أو عدد محدد من الملصقات.",
+  "pub_date": "2026-12-25T14:00:15.5370729Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXNiNndoV0sxdVFxT3F2SUIrLzJ3dzd2R3AwTGNaYlpHRXY5YlVCN0EraXhuYTMxcmppaTJuVjFCcVZtQlJZR0dDbHdWdnZLWnRhQ3ZDMEtTZERtR0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA2Njg2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zMl94NjQtc2V0dXAuZXhlClZ2NUJtWXhBS1ZFVkhDRjVxQ2ltcy9LT09sbmZ1Qm1VYktsbkNrY3UwNlVzQTBzMmY2Smo0amNLTjBpclZNV05mdEJ4T0F0TDdXR2hNYjN3TW10YkRnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.32/alghaith-market_1.8.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXA2TS9lbFd4am9KQm1jUGpCTnA4MEpyRlBmUmtxL0VzTnM5SXMxbEV4ei9XUjZhMVR5TUlreFBTZ3V2VFlNSlZCVHVYMVRFa3hTN21XUjN1bE9pbFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA3MTIzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zM194NjQtc2V0dXAuZXhlClRpL1ZjSUVQTjkrbHlTRHJVRUJaaFIwM2lNdUJ4R1ZDQ1ZNVlJhOEN3djRxL2NKQkkrdzhXV3dlMmh6czRCV0RMV2pKS0JYYnNSMUFWN3QrSHNlUUJnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.33/alghaith-market_1.8.33_x64-setup.exe"
     }
   }
 }
