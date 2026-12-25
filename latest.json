@@ -1,11 +1,11 @@
 {
-  "version": "1.8.38",
-  "notes": "كتابة كمية المنتج مباشرة من لوحة المفاتيح في سلة البيع، وتحديث الإجمالي تلقائياً. إضافة زر حذف قائمة التاجر بعد حذف جميع أصنافها، مع تنبيه قبل حذف الصنف وحماية كلمة المرور.",
-  "pub_date": "2026-12-25T17:23:33.7093082Z",
+  "version": "1.8.42",
+  "notes": "حذف التاجر للمدير بكلمة مرور، ربط الميزان بوكيل الغيث، نقل النقد والبطاقة بجوار الإشعارات، والتمرير التلقائي لسلة البيع.",
+  "pub_date": "2026-12-25T19:51:35.632Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXNWNmpDL2tSN3pXSXlxeFU1clNJeG1iQWh3cGhNSEQ3VjltdzZyK0J4NjI5aVpOcDFTS0w1Tzd4aTYwaG1id2tzVWFzZS9EVm1rQ3hOYVQrczZuUnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE5MzM3CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zOF94NjQtc2V0dXAuZXhlCjY0aStYUHIrSzEzMkxvSW1jc3Q3dS9KWFg0Q1dTcDltU2loYnJLN1dORENqeWJFSHAwem1WN3lPR0tXaU1hR3BpWFZVb3U4RDN3Ri8vSTFBWXhyU0JRPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.38/alghaith-market_1.8.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXB5MENjZ0lXR3JiVEpyN2locU5DQXlKcTNTVDhwMnF3L2FwQzgwalBrOXpVbzNzd2lsOFA5UUh5OWREcjNwUyttOTAxZ1dFTGpYU1dUMExNNEZVWkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI4Mjk1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40Ml94NjQtc2V0dXAuZXhlCklYa3YySkVXL0F0bEt1RkxJdlk1NmR2SlNmTGdXRm8xMFQ5VCt1K3dGbVdubjBwNWlFWDVFQ2ZYakFNSGdla0xJWWlNV3BUWElKUEgvZXJYOFNmZkJnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.42/alghaith-market_1.8.42_x64-setup.exe"
     }
   }
 }
