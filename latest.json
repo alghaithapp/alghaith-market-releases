@@ -1,11 +1,11 @@
 {
-  "version": "1.8.24",
-  "notes": "إعادة تصميم التجار وقوائم المشتريات بصفحات كاملة وجداول واضحة، وتعديل حقول الأصناف بكلمة المرور مع تحديث المخزون والحسابات، وعرض الإجماليات أسفل الجداول.",
-  "pub_date": "2026-12-25T11:44:23.075973Z",
+  "version": "1.8.26",
+  "notes": "إعادة تصميم جدول المنتجات وتعديل حقوله مباشرة بكلمة المرور، وتعديل اسم التاجر وهاتفه، وإنشاء قائمة شراء من صفحة التاجر مع التحقق من القوائم المفتوحة.",
+  "pub_date": "2026-12-25T12:01:00.882582Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWxiMjdqZ0RpWjluMzVGaXdQTm1sOU9FUFNJN3N2eFRJOEV2T1B4M1poa0ZzR3MxUTlnZElpNUhJQmNlMCtPRkJSN1pLVFk4b21yYUVoTDd3bGtuakFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4OTkzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yNF94NjQtc2V0dXAuZXhlCnVDb1B0V0NlMVRUb3Y2VVhkdDZWVG92OWxwRW5uYklXVnBJV3lnSXE5LzZsTTJQRUtuV2NPeGVzTVB4Y2daZ2syejhtZGhmTHdVdndMZkFaZ0Z1TUFRPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.24/alghaith-market_1.8.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW5JczRaelgzeThNZXZNWVg1ZXB6bkdLY2dmeGNuUFo0NjNLaGhPS051SWxrN3lvem5VNllHVmxoM2Zpa0haY3VuZHJqTWpuakQ1ZzRCOEVyemhLbndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5NzE2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yNl94NjQtc2V0dXAuZXhlCk1ma1dnejVxMU05RktmWUF0eWdoK2lROFFpZlZROFN3TkZNbWNOUU9SRmF6djNmTHZZR2VRV0FSY0d1RTV2K3JlTWtpT29jSncwUHFoV2hrclJldENRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.26/alghaith-market_1.8.26_x64-setup.exe"
     }
   }
 }
