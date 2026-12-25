@@ -1,11 +1,11 @@
 {
-  "version": "1.8.26",
-  "notes": "إعادة تصميم جدول المنتجات وتعديل حقوله مباشرة بكلمة المرور، وتعديل اسم التاجر وهاتفه، وإنشاء قائمة شراء من صفحة التاجر مع التحقق من القوائم المفتوحة.",
-  "pub_date": "2026-12-25T12:01:00.882582Z",
+  "version": "1.8.27",
+  "notes": "إدخال تاريخ صلاحية المنتج بالأرقام مباشرة من اليمين: اليوم ثم الشهر ثم السنة، مع الانتقال التلقائي والتحقق من صحة التاريخ ودعم الأرقام العربية والإنجليزية.",
+  "pub_date": "2026-12-25T13:05:30.660146Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW5JczRaelgzeThNZXZNWVg1ZXB6bkdLY2dmeGNuUFo0NjNLaGhPS051SWxrN3lvem5VNllHVmxoM2Zpa0haY3VuZHJqTWpuakQ1ZzRCOEVyemhLbndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5NzE2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yNl94NjQtc2V0dXAuZXhlCk1ma1dnejVxMU05RktmWUF0eWdoK2lROFFpZlZROFN3TkZNbWNOUU9SRmF6djNmTHZZR2VRV0FSY0d1RTV2K3JlTWtpT29jSncwUHFoV2hrclJldENRPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.26/alghaith-market_1.8.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXFNSmRsM1A4S3VURHRUWmU5NVBSdCtINmlRVlFiQ2JZZnR5RGVDQzZmNUd3czFsRzFUZUxPSzB2MnowSW1mdnF5VFFqcUpKRXJpdEFKMWJtTUxwUlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAzODY1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yN194NjQtc2V0dXAuZXhlCjBZNHlLWEVvNFp6WFlwd3dCOGJVdEFnMG84cllkYUt0Q2FxWUs0RSt0czdNTWhhejcwcXhxVnUwWnNlVXVINis4b0hmWU45TGV4Z0JLanRpQlAwMkJ3PT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.27/alghaith-market_1.8.27_x64-setup.exe"
     }
   }
 }
