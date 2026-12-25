@@ -1,11 +1,11 @@
 {
-  "version": "1.8.34",
-  "notes": "تحسين تحرير المنتجات وقوائم التجار داخل الجدول، وتوسيع الحقول ووضع أزرار الحفظ والطباعة والإلغاء في صف مستقل لتجنب تداخلها مع البيانات.",
-  "pub_date": "2026-12-25T14:04:35.1658711Z",
+  "version": "1.8.35",
+  "notes": "إتاحة تعديل المنتجات مباشرة في جدول المنتجات وقائمة التاجر للموظفين المصرح لهم دون كلمة مرور إضافية، مع استمرار حماية حذف أصناف القوائم والقوائم.",
+  "pub_date": "2026-12-25T14:16:51.1218515Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWlSOWRaOVdGeFdHVzdqYjNGQUNKeVNzYkxGS2MxR2dEUi84b0VTTXdneVE5emM3MHkzcm9GelFMV0puWDUrMjlLMmZOcjZndmI0Skd5NnRyN2tITEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA3NDEwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zNF94NjQtc2V0dXAuZXhlCjZjbDU3V1d0c2tXZTVGeU5Cak5IaFY1bFlOTzZMUjBIcWtkcTlHa1F5TlFVV0c0SlZwMjdlNFF6T21JNEc4N1FwaUpKMVYwYVNtTlpOZ1FaanloVUJBPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.34/alghaith-market_1.8.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW1sVzhSd2lMT2lReEpMdGpuQkxPK1RoOHYrbHo2by9mSGFBOXU0OXcwZjNuODZRbUh6Nm8zSW12K08xQmFNUmppK05lS3N2eVpNV3RUcUxUSzY4NEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4MTEzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4zNV94NjQtc2V0dXAuZXhlCmJHb3Y4ZWN1cnhCM1lOUGlKdmlrTUViaUQyQTVZQ1RaZ2NueGVXSTYwQW02RU9jemd2Wm01dnA1UDhudUcwUk9pOUxNWitIb3RzZ3NybzVHWkR2UURRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.35/alghaith-market_1.8.35_x64-setup.exe"
     }
   }
 }
