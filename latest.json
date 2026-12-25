@@ -1,11 +1,11 @@
 {
-  "version": "1.8.19",
-  "notes": "وكيل الكاشير الذكي وإرفاق الصور وتحليل قوائم المشتريات وإكمال الباركود والصلاحية، وحذف القوائم بكلمة المرور وإصلاح مزامنة حذف المنتجات.",
-  "pub_date": "2026-12-24T17:37:21Z",
+  "version": "1.8.21",
+  "notes": "تحسين عرض قوائم المشتريات: توحيد إجماليات الأصناف والقطع والوزن ومبالغ الشراء والدفع في أسفل القائمة.",
+  "pub_date": "2026-12-25T11:19:43.489455Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWloSXlNZkJVL3hLdW0vdUE4TmpKdlZtc0M2UDd3WFF4WEw4eS9VczBwRjNQaktQb0xBb1YrNlVjbGFKbnI1eUJUYUdJSTBGdkg5cnZJM2tLWGdqdGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMzNTcyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4xOV94NjQtc2V0dXAuZXhlCkFWY04xS3FZMGd6aVhEa0x6SkdhZklOWWRNREt1ZWpCRlRKMHd3U25MWGdSRCtmaWMrZHVNUjJFNnhqdFMvbTM5UzE4UGRMMzFnZFBUQkc2N3FTekJ3PT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.19/alghaith-market_1.8.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWpRT1FaVEUvTFBVSk1FV0MwVXE0WFVKaDFLM0hqRmFHYXd4K2R2TVh5R1lNQ0NKMk9ha21BOWNnd1dNeEUxTXViOHBLcmgxV2I2Q1MwdWNySDVKQUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk3MjM4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC4yMV94NjQtc2V0dXAuZXhlClVMKzRXUUN2cFovSWZoRTBkNGlqU3FFd3J1SXJyakNTb3pYRUQrd0VoQnhmdVNxUUZ3T2hmeEVBN2pKS0JUcjhyMlZRbzkzOWVwcHJVUWRudWE5SkFnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.21/alghaith-market_1.8.21_x64-setup.exe"
     }
   }
 }
