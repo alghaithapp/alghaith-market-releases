@@ -1,11 +1,11 @@
 {
-  "version": "1.8.45",
-  "notes": "الحفاظ على سعر الكيلو المطبوع من الميزان عند تطبيق سعر الجملة على السلة.",
-  "pub_date": "2026-12-28T13:39:28.8626691Z",
+  "version": "1.8.46",
+  "notes": "إمكانية تعديل عدد ملصقات الميزان في سلة البيع، مع احتساب الوزن الكلي والسعر والتحقق من المخزون.",
+  "pub_date": "2026-12-28T18:49:41.777Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.45/alghaith-market_1.8.45_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVReC9OT0VCNHNSV2xKR1J6VExhT2FlZ1g3MVlrbUFRNVFaZGh1Y0xYQjZlYk9Dc2RXcHN2UjkxWVRWdTNWMDRkc3g2RWo4T3d4UldQYUExZEJaREFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY1MTM4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40NV94NjQtc2V0dXAuZXhlCjZ2NXI2SXpDUjhncUtBZmJCTzVxWk9TS3A3M2k1RXdRVEF0WjNCeTlxbTJpU0dZb3pPbzVhd1VYYjhvT1RlL0RUalAvSHM1U09hTW9wV2FFTXBZMkFnPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWtQZGdTMDBIbGxsbjFQbDl3eTY4TEJhVUFPanNSeHpxOWZSeTFaUXVnNnlCcVNvM3pSK1pjZ2syRUQ4Vmk5SENGWnozZk9rN0xsTktkUlBBUDM2OXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgzMzMwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40Nl94NjQtc2V0dXAuZXhlCjk3dDB2RWh6LzBDdFhRQjBRck95bi9sT3R4Y3dBdkJWMHJaSVV0MFRZVDZFODZYZ2xNeGNHYllyUzdGUk5QWnkreVB6VG8vTFZBL2JEQkZoT1lCUkJnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.46/alghaith-market_1.8.46_x64-setup.exe"
     }
   }
 }
