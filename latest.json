@@ -1,11 +1,11 @@
 {
-  "version": "1.8.43",
-  "notes": "ربط طابعة الستيكرات بوكيل الغيث للطباعة عن بعد، مع اعتماد الطلب وتتبع حالة الإرسال ومنع تكراره.",
-  "pub_date": "2026-12-27T18:39:15.204Z",
+  "version": "1.8.44",
+  "notes": "ربط طابعة الفواتير بوكيل الغيث للطباعة المباشرة للفواتير وقوائم المشتريات والتقارير، مع منع التكرار.",
+  "pub_date": "2026-12-28T13:20:34.7684848Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXI0blAyMDFKd1RSdGVVdmhiTUU4dnd6ZXFPMUVzT0NxR2ZockFZQnNXbDlxY002dnhwb0FnRTBqQ21oTDcvVkdxS0pBekJCdlFUWWEzY1p6UCtyaVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk2NTU0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40M194NjQtc2V0dXAuZXhlCmVMWW5LSGUzczc5RVdUK2wrQTJDRnJVTlBodUp0MmZBTFZnb1Fvd1h6RSt5YTlWbVBvRkRLM0ZJN3ltRmZrTk1kNU40TnBFL3JaTllObjFCT2w2dUFnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.43/alghaith-market_1.8.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVoM3AvWXdzV2JDdURJdkFEYURjcmdCNzczeFFJQU1qbWl5U3ljMjJTOXFaKzdwQzM3bU43bEpOOTUzR09ZMm1WUUNhWmk4SFdNK0VTNEpIbTM1ZkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYzNzgzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40NF94NjQtc2V0dXAuZXhlCmNoblpyT3JXbFAzNnZYOTJJRDh2SDFKZkcrVElvUUwvSUcybnljQ3ArZk5OR05wUURMK005dzNUNmpuemFhNnBUSU1xMjZXeWl5MWprdll0TERVVkRnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.44/alghaith-market_1.8.44_x64-setup.exe"
     }
   }
 }
