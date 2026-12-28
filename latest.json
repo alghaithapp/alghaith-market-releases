@@ -1,11 +1,11 @@
 {
-  "version": "1.8.44",
-  "notes": "ربط طابعة الفواتير بوكيل الغيث للطباعة المباشرة للفواتير وقوائم المشتريات والتقارير، مع منع التكرار.",
-  "pub_date": "2026-12-28T13:20:34.7684848Z",
+  "version": "1.8.45",
+  "notes": "الحفاظ على سعر الكيلو المطبوع من الميزان عند تطبيق سعر الجملة على السلة.",
+  "pub_date": "2026-12-28T13:39:28.8626691Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVoM3AvWXdzV2JDdURJdkFEYURjcmdCNzczeFFJQU1qbWl5U3ljMjJTOXFaKzdwQzM3bU43bEpOOTUzR09ZMm1WUUNhWmk4SFdNK0VTNEpIbTM1ZkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYzNzgzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40NF94NjQtc2V0dXAuZXhlCmNoblpyT3JXbFAzNnZYOTJJRDh2SDFKZkcrVElvUUwvSUcybnljQ3ArZk5OR05wUURMK005dzNUNmpuemFhNnBUSU1xMjZXeWl5MWprdll0TERVVkRnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.44/alghaith-market_1.8.44_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.45/alghaith-market_1.8.45_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVReC9OT0VCNHNSV2xKR1J6VExhT2FlZ1g3MVlrbUFRNVFaZGh1Y0xYQjZlYk9Dc2RXcHN2UjkxWVRWdTNWMDRkc3g2RWo4T3d4UldQYUExZEJaREFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY1MTM4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40NV94NjQtc2V0dXAuZXhlCjZ2NXI2SXpDUjhncUtBZmJCTzVxWk9TS3A3M2k1RXdRVEF0WjNCeTlxbTJpU0dZb3pPbzVhd1VYYjhvT1RlL0RUalAvSHM1U09hTW9wV2FFTXBZMkFnPT0K"
     }
   }
 }
