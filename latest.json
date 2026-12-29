@@ -1,11 +1,11 @@
 {
-  "version": "1.8.49",
-  "notes": "تسعير الجملة حسب الكمية مع سعر السيت الدقيق والحفاظ على المخزون بالقطعة",
-  "pub_date": "2026-12-29T12:20:34.6123194Z",
+  "version": "1.8.50",
+  "notes": "سجل مبيعات اليوم لموظف المبيعات، عرض الفواتير بالتفصيل وإعادة الطباعة وإجماليات النقد والبطاقة",
+  "pub_date": "2026-12-29T15:22:42.7931079Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.49/alghaith-market_1.8.49_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW52VjhwTnFGOG5Ua2U4dHdlYkRhVnZJMmdsKzFFc3Y5cUpXbFBqa2hNOEkybllHUzA1SHJiSzBmbFdGcVl5UnVkYXdzN1ZLQjZUcE5hTi9Vd01CeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2MjkwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40OV94NjQtc2V0dXAuZXhlCllsUXNiRkU1dkFMSVFybkZaZ1JBTWljOElQb0lFUG1qYUZnRW5OY01lbXMzOXpvS1ZRcGVSRUYvTHhMUFRNZElRUzVpZEEwelp1UDFDS1ZLbERPU0F3PT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW8zNmV0MEJERTVhMUpCNnRTN1VPbENyOEZxK0gwbHpoV3c5NlB0dkJmZ2tkclNIdTRzSXZhQWRIblNZU2hpajFzenRadUcweFVtc3B1dVlDQ00vWlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1NzIwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41MF94NjQtc2V0dXAuZXhlCjRPc1FISDBXTk9HbXM0YTdqbnd2SEtwdVlCMHI1V212amt2aE1zcEp3MUV4SFpDa2xyM050Wm85L3k3V1A3UXg5bzhPR3oxWkRMRWNQSklFSmdzR0JnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.50/alghaith-market_1.8.50_x64-setup.exe"
     }
   }
 }
