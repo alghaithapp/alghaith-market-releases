@@ -1,11 +1,11 @@
 {
-  "version": "1.8.54",
-  "notes": "دعم طباعة سعر الرف بمقاس 50×20 ملم مع باركود صغير اختياري وأمر مستقل عبر وكيل الغيث",
-  "pub_date": "2026-12-29T18:27:15.4181682Z",
+  "version": "1.8.55",
+  "notes": "البحث في سجل فواتير الموظف حسب التاريخ وتعديل أي فاتورة تخصه ضمن الدوام المفتوح داخل سلة البيع",
+  "pub_date": "2026-12-29T19:34:32.8201042Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.54/alghaith-market_1.8.54_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWxmQS8vNnBLdFhxbHY1ZHJxZ2hWSGlydlVZQ2s0bG12VWpBYXp1K1N6VVdTckxtczk0NmVPU1BjQjArVG1wNU9EaEp2K0VhdExWR1hpMnZkQW1KMXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY4ODEwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41NF94NjQtc2V0dXAuZXhlClFQdEZJblN4VjRDeDRsUnN5RHViUVE4WnFBdnNCNm92cDZuQzMrMUlPeWdSS2EwSEhFREtibEcvUXNPMG1lbFFDKzIwakNINmkraFpJbDdCWUFTUkNnPT0K"
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.55/alghaith-market_1.8.55_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXVOa2RNbm4yRkJ3aTVZYk1tMG1NMllxUjQrMU9TUWo0S2xGZ3ArdUp0elcxaVBZN0Nhb08ydkd2SGZITHF0UnYrMlBzankxNzd1TFlaOU14NS9DYXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY5NDAyCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41NV94NjQtc2V0dXAuZXhlCmxiRDJSVnFoMkx2YUhyZlJJZCtoSTIvTFJnemtvektodHpWVXIzOFlVd2tTYWY3dkRhNzBkVVZPRnRBVUtEa25SS3F2U2lTd3JoRG5JQ3NrOGNwZkFnPT0K"
     }
   }
 }
