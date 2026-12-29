@@ -1,11 +1,11 @@
 {
-  "version": "1.8.48",
-  "notes": "تقريب إجمالي البيع لأقرب 250 دينار، خصم آمن للفاتورة، تعديل آخر فاتورة، وتحديث المخزون والتقارير",
-  "pub_date": "2026-12-29T11:51:34.969Z",
+  "version": "1.8.49",
+  "notes": "تسعير الجملة حسب الكمية مع سعر السيت الدقيق والحفاظ على المخزون بالقطعة",
+  "pub_date": "2026-12-29T12:20:34.6123194Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXYrTWJCTE5EWC8wakQ4bURHQWNta1BZMkN4NVpmV3pDSXRtVkhGTUk4ODVEeFNDUnNiYXdkYnZVcFNYV081TGlHTjQ1ZlRYbmE4aklObGdaOXp5R0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1MDk0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40OF94NjQtc2V0dXAuZXhlCitHK3dPTjVLRXBUNnZxc0RZV2JlSVFUZ2ZuZ09senFSWExOWjU5VzJEUldRMXNRUjc2RHNCSkVsTGptWkdEbEg1YkIzSkcwV0RLYWU0S1RVQXFIOEJnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.48/alghaith-market_1.8.48_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.49/alghaith-market_1.8.49_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW52VjhwTnFGOG5Ua2U4dHdlYkRhVnZJMmdsKzFFc3Y5cUpXbFBqa2hNOEkybllHUzA1SHJiSzBmbFdGcVl5UnVkYXdzN1ZLQjZUcE5hTi9Vd01CeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2MjkwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC40OV94NjQtc2V0dXAuZXhlCllsUXNiRkU1dkFMSVFybkZaZ1JBTWljOElQb0lFUG1qYUZnRW5OY01lbXMzOXpvS1ZRcGVSRUYvTHhMUFRNZElRUzVpZEEwelp1UDFDS1ZLbERPU0F3PT0K"
     }
   }
 }
