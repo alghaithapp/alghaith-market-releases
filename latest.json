@@ -1,11 +1,11 @@
 {
-  "version": "1.8.50",
-  "notes": "سجل مبيعات اليوم لموظف المبيعات، عرض الفواتير بالتفصيل وإعادة الطباعة وإجماليات النقد والبطاقة",
-  "pub_date": "2026-12-29T15:22:42.7931079Z",
+  "version": "1.8.51",
+  "notes": "طباعة ملصقات أسعار الرفوف 50×20 ملم مباشرة من وكيل الغيث، مع حماية من تكرار الطلب",
+  "pub_date": "2026-12-29T15:51:40.8445575Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW8zNmV0MEJERTVhMUpCNnRTN1VPbENyOEZxK0gwbHpoV3c5NlB0dkJmZ2tkclNIdTRzSXZhQWRIblNZU2hpajFzenRadUcweFVtc3B1dVlDQ00vWlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1NzIwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41MF94NjQtc2V0dXAuZXhlCjRPc1FISDBXTk9HbXM0YTdqbnd2SEtwdVlCMHI1V212amt2aE1zcEp3MUV4SFpDa2xyM050Wm85L3k3V1A3UXg5bzhPR3oxWkRMRWNQSklFSmdzR0JnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.50/alghaith-market_1.8.50_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.51/alghaith-market_1.8.51_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWhCUForZ0UwQXpDbVVsMkowNFpwQVR0QnJFY2dKaktOMUh3VmxWdk5rRTVJdFJWMXVJRDM1MXZYY3JoOUw2MUxGZFdxNUxwMUdYUjJNVGtnb3luVVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU5NDIxCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41MV94NjQtc2V0dXAuZXhlCm9CWFlsQ0E5N1lHWlkvV3dvL2d0VlJtb1p2RVNHMVhyUGxma3VTTXhMZndJZVhUeWhWYjE1U2VGMlhSN1VwS1BsUHVPZVpvOU9jWEwwTmFqbFNvUURnPT0K"
     }
   }
 }
