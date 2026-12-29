@@ -1,11 +1,11 @@
 {
-  "version": "1.8.53",
-  "notes": "استرجاع بسعر فاتورة البيع الأصلية بعد الخصم والجملة، منع تكرار الاسترجاع، وتعديل آخر فاتورة من داخل سلة البيع",
-  "pub_date": "2026-12-29T17:45:28.2558562Z",
+  "version": "1.8.54",
+  "notes": "دعم طباعة سعر الرف بمقاس 50×20 ملم مع باركود صغير اختياري وأمر مستقل عبر وكيل الغيث",
+  "pub_date": "2026-12-29T18:27:15.4181682Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.53/alghaith-market_1.8.53_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXFib3FuMkhsREVEU2RGbEdDZHB1TGdSTllGaXZtYWozandidFREK0NxQlFseXFTcndWZWpvc0tZb0hPemJMRWN3MTlhUCtuT1FjbE1kdjRMSlRnS2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2MTQ2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41M194NjQtc2V0dXAuZXhlCm5iZitzc3VsemNFWUJJRkpyVWRERkJLc21yaThhM3NzYTN1T1dNZVBWVTlGZkNlZkpIUkNIRWZWclpGdlFOVzhVWkhzL3dDTmxNd3lDeTZ3U0h1VUFnPT0K"
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.54/alghaith-market_1.8.54_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWxmQS8vNnBLdFhxbHY1ZHJxZ2hWSGlydlVZQ2s0bG12VWpBYXp1K1N6VVdTckxtczk0NmVPU1BjQjArVG1wNU9EaEp2K0VhdExWR1hpMnZkQW1KMXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY4ODEwCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41NF94NjQtc2V0dXAuZXhlClFQdEZJblN4VjRDeDRsUnN5RHViUVE4WnFBdnNCNm92cDZuQzMrMUlPeWdSS2EwSEhFREtibEcvUXNPMG1lbFFDKzIwakNINmkraFpJbDdCWUFTUkNnPT0K"
     }
   }
 }
