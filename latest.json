@@ -1,11 +1,11 @@
 {
-  "version": "1.8.56",
-  "notes": "تحسين صفحة البيع، تصغير عرض السلة 30%، تثبيت المجموع وزر تسجيل البيع، وإظهار أدوات البيع عند الطلب.",
-  "pub_date": "2026-12-29T21:25:17Z",
+  "version": "1.8.59",
+  "notes": "لوحة المدير: عمليات البيع على صفحات من 10 عمليات، صافي الربح المحاسبي، وفلاتر اليوم وآخر 7 و30 يوماً وفترة مخصصة بالتقويم.",
+  "pub_date": "2026-12-30T09:15:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW5ra0w2ZGRMTEJtVUJtajIyOVBnQy9rTWp0RDJhSVdESjNORFFKaGZZWTR6a09OTDZOUnR6WUJyNjNvcE8wQU5wMVJidldta1hGaENDeHVzdG9xZmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc5MzU1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41Nl94NjQtc2V0dXAuZXhlCkpBeE1DUERUOXJIRThpMVJWSmEvQTFNczFiZTJPcjhMNVc2alN4QjVTeUF3a2I2NDZpZVpGTm4xSFE5c21FNWM0enVZYjBUbDRiRzJHODcyOTQwaER3PT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.56/alghaith-market_1.8.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWlCSkx1ekY0SXFuTG5YclZqdVZuaFhWVk15VnV3K0N3V3NPYlh4bkQzRCt5NlB0UHFoektJV21rd2RsdTJ4bVFENVZqUXkxYmZvRVFjenhmRmRWdFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxOTI1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC41OV94NjQtc2V0dXAuZXhlCkpzcytPbmd2U3JldDQyaEM1THFRcG1VOUpXeisvcG9UUTFQZUJKYlpzTUk5alVVK2lET0lod3RTV1RVaDlBbGh1ejBoNnNpazdqd3lKLzRTcHlDU0FRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.59/alghaith-market_1.8.59_x64-setup.exe"
     }
   }
 }
