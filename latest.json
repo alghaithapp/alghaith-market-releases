@@ -1,11 +1,11 @@
 {
-  "version": "1.8.60",
-  "notes": "دعم كميات شراء المنتجات الموزونة حتى الغرام، مع احتساب التكلفة والمخزون وتصحيح الكميات.",
-  "pub_date": "2026-12-31T12:29:43.015859+00:00",
+  "version": "1.8.61",
+  "notes": "دعم دمج الأصناف الموزونة وإزالة رقم PLU المؤرشف من الميزان بعد التأكد من الدمج والتحقق من ذاكرة الجهاز.",
+  "pub_date": "2026-12-31T13:38:23.709973+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWpMQktVRFdHb2lPRk1oa2plU0JPT09LTVg4dGZLQThYNlVSUkZKallFUEtYUHVwczFBeDlMblovR0x1QjRZRGhvS1puMk8zU2UveHVUYVNtUWwyb2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwMTQ5CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42MF94NjQtc2V0dXAuZXhlCjRYNGE1Slcyb1ZMRDBoeGg4MlYvV2phWUlpeURwTDhnSElpaXhacmZ0WFNiTkdBaU9yWVFkMDZtQnd1eEdYTnZUdXRDTVZEV1FRNUk5Y1RtT2FjMERnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.60/alghaith-market_1.8.60_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXBGUTJ0RHRrTmZFcjRqQTRrSUdzNXgwbEU5d2Y3dmFXT0ZCdDRpcGk0aC84NGhkZzY3R0M0WVRWNVpSUHd0c1hEZFd2QW0vcDlsaXlPaUhFY3FnU0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIzMzY4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42MV94NjQtc2V0dXAuZXhlCi9rSFMrTEtkUFVyUWlNbmszZXVTdkV3Qm9QUXYwajZvRWIxN0ZGMnk3aE9PWWFoOERDNUp3TmRvclBlYittd1I5SGpwUnZSRGVXSlM5Q1pxeDVCcEFRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.61/alghaith-market_1.8.61_x64-setup.exe"
     }
   }
 }
