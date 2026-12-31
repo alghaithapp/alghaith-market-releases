@@ -1,11 +1,11 @@
 {
-  "version": "1.8.61",
-  "notes": "دعم دمج الأصناف الموزونة وإزالة رقم PLU المؤرشف من الميزان بعد التأكد من الدمج والتحقق من ذاكرة الجهاز.",
-  "pub_date": "2026-12-31T13:38:23.709973+00:00",
+  "version": "1.8.62",
+  "notes": "طباعة ملصقات الأصناف الموزونة 50×20 ملم باسم الصنف وسعر الكيلو ورقم الميزان عبر وكيل الغيث، مع حماية التكرار.",
+  "pub_date": "2026-12-31T18:50:11.408975+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXBGUTJ0RHRrTmZFcjRqQTRrSUdzNXgwbEU5d2Y3dmFXT0ZCdDRpcGk0aC84NGhkZzY3R0M0WVRWNVpSUHd0c1hEZFd2QW0vcDlsaXlPaUhFY3FnU0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIzMzY4CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42MV94NjQtc2V0dXAuZXhlCi9rSFMrTEtkUFVyUWlNbmszZXVTdkV3Qm9QUXYwajZvRWIxN0ZGMnk3aE9PWWFoOERDNUp3TmRvclBlYittd1I5SGpwUnZSRGVXSlM5Q1pxeDVCcEFRPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.61/alghaith-market_1.8.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXZaUTUwZ1RZaWZiQ0Q3cGhDcGNhNW1jejBLQWVPYTJROXRNbWpSZWxzam5iaW1tNkQyanVpU0Q3N2VDbFVUODlBQ21xMGo2SDRYWm8vWUtUajRuWkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQyOTM3CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42Ml94NjQtc2V0dXAuZXhlCis0dDl5SkJPOE9vOEJLQUhxZTB5bURYb3dZS3gyd1dBamMySGJxUTNCWkhDSGw0djVtb2t4dmF3SlhxTzBhS1V3MzBJMGVIWnliK0xDNllqaDMwK0FRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.62/alghaith-market_1.8.62_x64-setup.exe"
     }
   }
 }
