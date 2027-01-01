@@ -1,11 +1,11 @@
 {
-  "version": "1.8.62",
-  "notes": "طباعة ملصقات الأصناف الموزونة 50×20 ملم باسم الصنف وسعر الكيلو ورقم الميزان عبر وكيل الغيث، مع حماية التكرار.",
-  "pub_date": "2026-12-31T18:50:11.408975+00:00",
+  "version": "1.8.63",
+  "notes": "نظام الولاء والمكافآت وربط حساب الزبون ونقاطه مع فاتورة البيع",
+  "pub_date": "2027-01-01T09:56:15.717Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXZaUTUwZ1RZaWZiQ0Q3cGhDcGNhNW1jejBLQWVPYTJROXRNbWpSZWxzam5iaW1tNkQyanVpU0Q3N2VDbFVUODlBQ21xMGo2SDRYWm8vWUtUajRuWkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQyOTM3CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42Ml94NjQtc2V0dXAuZXhlCis0dDl5SkJPOE9vOEJLQUhxZTB5bURYb3dZS3gyd1dBamMySGJxUTNCWkhDSGw0djVtb2t4dmF3SlhxTzBhS1V3MzBJMGVIWnliK0xDNllqaDMwK0FRPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.62/alghaith-market_1.8.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXQ4TWV4WWZjZTNybXdNV1VxK3RtVm5KSzdqRW13bmYzOWlIZnlCTldBQXZsajJhdXp5dDRhUENHRWYwWC9KenY3MU5mNTBHUGxQb1ZadzFWanZDMlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3Mzc1CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42M194NjQtc2V0dXAuZXhlCjM3aTFBV01LUGtDdlVsOVFtYjVZbk9BM0lXWFBTbGxVcUJWb2NJVnl1MXdncGJLVThkNWtvODVJNzRFTlVkLzNRcXhHNCtEc0VOZUxVTE5HcEJqcEFRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.63/alghaith-market_1.8.63_x64-setup.exe"
     }
   }
 }
