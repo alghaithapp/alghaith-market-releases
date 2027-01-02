@@ -1,11 +1,11 @@
 {
-  "version": "1.8.65",
-  "notes": "منع تكرار قراءة الباركود في السلة مع زيادة الكمية يدوياً",
-  "pub_date": "2027-01-02T07:45:16.816Z",
+  "version": "1.8.66",
+  "notes": "السماح بتكرار قراءة الباركود وزيادة الكمية تلقائياً",
+  "pub_date": "2027-01-02T12:55:54.045Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW9NSkJaTDIyMWMyRGV1QUdnR2JEWGEyMm45QVlqWm1IZnZsVjFCd0hlQ1BNeGJicjJiODlnTkxIb3p3Rm9nT1BURjdTZ3pxRWE4L3Z0dHNrQU1RRVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1OTE2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42NV94NjQtc2V0dXAuZXhlCmYvS3VwcGNyZ2VtYTAxcWhDdnVRcFdyOGhVLzY1aFBZK0VuUUxrNVp3MkgvRzg2K3k1cDNDWWNWZnJaelF6V2RwOERkMFhzQThVdFdpSDlWYlRzZURnPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.65/alghaith-market_1.8.65_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWdRcTNFMUZZZ0ZYNGhtV21XSEdZbUpyTGNKYlNjblhVTDJyWFM5REVhQWt3NU9KZmxUOEVvU1RHdUJMbjVEN2RqbVh6NWdZaVNwSVBRcVR6THEvclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk0NTUzCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42Nl94NjQtc2V0dXAuZXhlCitLbDlKUU0xZjJpUS9HOHdONTNNYjczR2JhT0VCaXIvOGh3TENucStOU0JrazdPVXJITXZEUXlCbXlkaVRJYkxhaHF2TEVFdW5ZdE5VOThlekcxcERRPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.66/alghaith-market_1.8.66_x64-setup.exe"
     }
   }
 }
