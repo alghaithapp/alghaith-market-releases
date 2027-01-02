@@ -1,11 +1,11 @@
 {
-  "version": "1.8.64",
-  "notes": "تسجيل الولاء من 5000 دينار والبحث عن الزبائن بالاسم أو الهاتف",
-  "pub_date": "2027-01-01T11:50:24.995Z",
+  "version": "1.8.65",
+  "notes": "منع تكرار قراءة الباركود في السلة مع زيادة الكمية يدوياً",
+  "pub_date": "2027-01-02T07:45:16.816Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXQ2OTAwWm43M3FMZmlIOU9YOEFYQXpJWUYrM1NHOCsrSnhvemZuOGk4RjVxb1VmQWJ2K1VnczhiaWFFd0N6bWRXM1p6UU50TVpBMlo0d3ZZU1BsckFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0MjI0CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42NF94NjQtc2V0dXAuZXhlClNuL0dEMUNOblBxZy9nVlJWaFZkN3IwK2xNOEEzL21OeFNzRjYzR2dpM2ZsQmpXWStha1RBOG81cGFrenBBblZpV3NUOUZFNEdJdysrbHFYTnIwM0N3PT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.64/alghaith-market_1.8.64_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSW9NSkJaTDIyMWMyRGV1QUdnR2JEWGEyMm45QVlqWm1IZnZsVjFCd0hlQ1BNeGJicjJiODlnTkxIb3p3Rm9nT1BURjdTZ3pxRWE4L3Z0dHNrQU1RRVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1OTE2CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42NV94NjQtc2V0dXAuZXhlCmYvS3VwcGNyZ2VtYTAxcWhDdnVRcFdyOGhVLzY1aFBZK0VuUUxrNVp3MkgvRzg2K3k1cDNDWWNWZnJaelF6V2RwOERkMFhzQThVdFdpSDlWYlRzZURnPT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.65/alghaith-market_1.8.65_x64-setup.exe"
     }
   }
 }
