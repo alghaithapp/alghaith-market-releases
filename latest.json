@@ -1,11 +1,11 @@
 {
-  "version": "1.8.68",
-  "notes": "تعديل عنوان فاتورة البيع",
-  "pub_date": "2027-01-02T14:07:47.709Z",
+  "version": "1.8.69",
+  "notes": "اختصار عنوان الفاتورة وإضافة إعلان التوصيل المجاني",
+  "pub_date": "2027-01-02T14:29:22.432Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSWpCcDA4NWlBMVNYcUJYVmpsZFJiZE9QWVlzU0o2L2ErZmZqN1NFT1Vodys5OGZOUUFxM3JOd1k1djhqZHVzTmFkcC8xOTB0WEkwY2JPSDQ3QzArTWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk4ODY3CWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42OF94NjQtc2V0dXAuZXhlClRrRkdaTi9obzVKcWIvK0lzMElUYkhWTUtJTS9RTHkzVDBGY3Vhd0N5NWQydElBdWlhV1VUbEJOZ1JJNzRZemR2SnA0ZmxSYXN2R2ptZWcrL1d2QUFBPT0K",
-      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.68/alghaith-market_1.8.68_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckFKTlo3bUpaSXFWSFhVSFhtK042UEtYcTdPRUkyRlV5Zm5zR1pidnVJWHdaWXVkL0FEbjBBM09ELzFLKzBkMTF4YkVTTHI0dFBpbWZ2a3BaUlhTOE9jM0pKM052UUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAwMTYxCWZpbGU62YXYp9ix2YPYqiDYp9mE2LrZitirXzEuOC42OV94NjQtc2V0dXAuZXhlCjB2T2xtd2JmUGUxdUFZVnNwY3I3cC9Sa2JMWFVqcmJYemJISENEdnp0ZlZZL3Y0S1JQMjE1aVZsdUFPYWxpYlYyeGdqWVZaTlNiSk9sZSt3b2YzMUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/alghaithapp/alghaith-market-releases/main/1.8.69/alghaith-market_1.8.69_x64-setup.exe"
     }
   }
 }
